@@ -11,7 +11,8 @@ scripts <- c(
   "03_spatial.R",
   "04_figures.R",
   "05_tables.R",
-  "06_exploratory_pca.R"
+  "06_exploratory_pca.R",
+  "07_territory_counts.R"
 )
 
 for (script in scripts) {

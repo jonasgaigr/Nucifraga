@@ -16,6 +16,7 @@ throughout, and residual spatial autocorrelation is checked for every model.
 ```
 Data/
 ├── Input/Oresnik_statistika.xlsx   # raw data – never modified
+├── Input/mapovani_2026.csv         # 2026 territory mapping, from Tab. 5–6 of the 2026 report
 └── Processed/fields_clean.csv      # cleaned data written by R/01
 R/
 ├── 00_setup.R          # packages, paths, constants, shared helpers and ggplot theme
@@ -25,9 +26,10 @@ R/
 ├── 04_figures.R        # publication figures (PDF + 600-dpi PNG/TIFF)
 ├── 05_tables.R         # result tables, descriptives, results_summary.md
 ├── 06_exploratory_pca.R # exploratory PCA of the habitat variables
-└── run_all.R           # runs 01–06 and writes session info
+├── 07_territory_counts.R # territories per field: 2026 transects vs whole field, top 2025 fields
+└── run_all.R           # runs 01–07 and writes session info
 Outputs/
-├── Figures/            # fig1–fig7, figS1–figS3; poster subsets fig3b/3c,
+├── Figures/            # fig1–fig9, figS1–figS3; poster subsets fig3b/3c,
 │                       # fig4b, fig5b/5c; Czech versions *_cs
 ├── Tables/             # model_results.{csv,xlsx}, model_diagnostics.csv,
 │                       # descriptives.csv, data_checks.csv,

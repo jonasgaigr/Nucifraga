@@ -140,6 +140,13 @@ width_double <- 175
 col_main <- "#1F5130"
 col_accent <- "#A9713C"
 col_points <- "#2E3B30"
+# Light spruce, the third colour where a figure needs three series. Against the
+# brown it stays separable under deuteranopia (OKLab ΔE 14); it is pale on
+# white, so use it for filled marks with a legend, not for lines or text.
+col_light <- "#94B97A"
+# Light nutcracker brown (tan), paired with col_accent for two counts of the
+# same kind (OKLab ΔE 19 under deuteranopia); also pale, so filled marks only
+col_accent_light <- "#D9B48A"
 # Light to dark spruce for sequential fills (density maps, PCA scores)
 pal_sequential <- c("#EDF3E6", "#0E301C")
 
